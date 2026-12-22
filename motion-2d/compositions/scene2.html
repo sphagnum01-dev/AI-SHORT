@@ -1,0 +1,151 @@
+<template>
+  <style>
+    @font-face {
+      font-family: "ThaiSans";
+      src: url("assets/fonts/Sathu.ttf") format("truetype");
+      font-weight: 400 700;
+    }
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      background: radial-gradient(circle at 72% 46%, #0f3d3e 0%, #091326 45%, #03050c 100%);
+      font-family: "ThaiSans", sans-serif;
+    }
+    #s2-fact-card {
+      position: absolute;
+      top: 155px;
+      left: 50%;
+      margin-left: -380px;
+      width: 760px;
+      padding: 28px 36px;
+      border-radius: 30px;
+      background: rgba(69, 10, 10, 0.88);
+      border: 4px solid #fb7185;
+      box-shadow: 0 0 48px rgba(251, 113, 133, 0.4);
+      text-align: center;
+      z-index: 6;
+    }
+    #s2-card-title {
+      font-size: 52px;
+      font-weight: 700;
+      color: #fecdd3;
+      line-height: 1.2;
+    }
+    #s2-card-sub {
+      margin-top: 8px;
+      font-size: 34px;
+      color: #fda4af;
+    }
+    #s2-stage {
+      position: absolute;
+      inset: 0;
+      z-index: 3;
+    }
+    #s2-bubble {
+      position: absolute;
+      top: 470px;
+      right: 110px;
+      padding: 22px 34px;
+      border-radius: 28px;
+      background: #f8fafc;
+      color: #0f172a;
+      font-size: 46px;
+      font-weight: 700;
+      box-shadow: 0 14px 40px rgba(0, 0, 0, 0.55);
+      z-index: 7;
+    }
+    #s2-bubble::after {
+      content: "";
+      position: absolute;
+      bottom: -22px;
+      right: 95px;
+      border-width: 24px 18px 0 18px;
+      border-style: solid;
+      border-color: #f8fafc transparent transparent transparent;
+    }
+  </style>
+
+  <div id="root" data-composition-id="scene2" data-width="1080" data-height="1920">
+    <div id="s2-fact-card">
+      <div id="s2-card-title">ตรวจพบวิญญาณออฟฟิศ</div>
+      <div id="s2-card-sub">ระดับความหลอน: 99%</div>
+    </div>
+
+    <div id="s2-bubble">ยังอยู่หรอ...?</div>
+
+    <svg id="s2-stage" viewBox="0 0 1080 1920" width="1080" height="1920">
+      <!-- Spooky mist circles -->
+      <ellipse cx="760" cy="1180" rx="340" ry="90" fill="#14b8a6" opacity="0.16" />
+      <ellipse cx="320" cy="1320" rx="280" ry="70" fill="#38bdf8" opacity="0.1" />
+
+      <!-- Desk on left -->
+      <rect x="60" y="1220" width="440" height="36" rx="12" fill="#451a03" />
+
+      <!-- Trembling Netivit on left -->
+      <g id="s2-netivit">
+        <path d="M125,1230 Q125,1070 265,1070 Q405,1070 405,1230 Z" fill="#1d4ed8" />
+        <rect x="172" y="860" width="186" height="206" rx="74" fill="#d8e3f0" />
+        <path d="M168,935 Q168,835 265,835 Q362,835 362,935 L348,895 L308,865 L268,885 L228,865 L186,895 Z" fill="#1e293b" />
+        <!-- Wide scared eyes -->
+        <circle cx="228" cy="952" r="24" fill="#ffffff" stroke="#0f172a" stroke-width="5" />
+        <circle cx="302" cy="952" r="24" fill="#ffffff" stroke="#0f172a" stroke-width="5" />
+        <circle cx="238" cy="952" r="7" fill="#0f172a" />
+        <circle cx="312" cy="952" r="7" fill="#0f172a" />
+        <!-- Sweat drop -->
+        <path d="M190,900 Q176,928 190,942 Q204,928 190,900 Z" fill="#38bdf8" />
+        <!-- Open scared mouth -->
+        <ellipse cx="265" cy="1020" rx="22" ry="26" fill="#0f172a" />
+      </g>
+
+      <!-- Floating spooky Ghost from right -->
+      <g id="s2-ghost">
+        <!-- Soft aura -->
+        <circle cx="745" cy="960" r="220" fill="#5eead4" opacity="0.14" />
+        <!-- Ghost sheet body -->
+        <path
+          d="M575,920 Q575,675 745,675 Q915,675 915,920 L915,1235 Q872,1180 830,1235 Q787,1290 745,1235 Q702,1180 660,1235 Q617,1290 575,1235 Z"
+          fill="#f1f5f9"
+          stroke="#99f6e4"
+          stroke-width="8"
+        />
+        <!-- Glowing eerie eyes -->
+        <ellipse cx="688" cy="905" rx="26" ry="34" fill="#0f172a" />
+        <ellipse cx="802" cy="905" rx="26" ry="34" fill="#0f172a" />
+        <circle cx="688" cy="902" r="9" fill="#2dd4bf" />
+        <circle cx="802" cy="902" r="9" fill="#2dd4bf" />
+        <!-- Whispering mouth -->
+        <ellipse cx="745" cy="995" rx="26" ry="34" fill="#0f172a" />
+        <!-- Reached wavy arms -->
+        <path d="M580,980 Q515,960 490,1010 Q535,1035 582,1020" fill="#f1f5f9" stroke="#99f6e4" stroke-width="6" />
+      </g>
+    </svg>
+  </div>
+
+  <script>
+    const tl = gsap.timeline({ paused: true });
+
+    // Warning card drops in
+    tl.fromTo("#s2-fact-card", { y: -60, opacity: 0, scale: 0.9 }, { y: 0, opacity: 1, scale: 1, duration: 0.45, ease: "back.out(1.7)" }, 0.1);
+
+    // Ghost floats in through the wall from right
+    tl.fromTo("#s2-ghost", { x: 420, y: 30, opacity: 0 }, { x: 0, y: -10, opacity: 0.95, duration: 1.2, ease: "power3.out" }, 0.15);
+    tl.fromTo("#s2-ghost", { y: -10 }, { y: -48, duration: 1.4, ease: "sine.inOut" }, 1.4);
+    tl.fromTo("#s2-ghost", { y: -48 }, { y: -8, duration: 1.4, ease: "sine.inOut" }, 2.8);
+
+    // Netivit trembles in fear (finite steps)
+    tl.fromTo("#s2-netivit", { x: 0 }, { x: -10, duration: 0.08 }, 0.9);
+    tl.fromTo("#s2-netivit", { x: -10 }, { x: 10, duration: 0.08 }, 0.98);
+    tl.fromTo("#s2-netivit", { x: 10 }, { x: -8, duration: 0.08 }, 1.06);
+    tl.fromTo("#s2-netivit", { x: -8 }, { x: 8, duration: 0.08 }, 1.14);
+    tl.fromTo("#s2-netivit", { x: 8 }, { x: 0, duration: 0.08 }, 1.22);
+    tl.fromTo("#s2-netivit", { x: 0 }, { x: -12, duration: 0.08 }, 3.4);
+    tl.fromTo("#s2-netivit", { x: -12 }, { x: 12, duration: 0.08 }, 3.48);
+    tl.fromTo("#s2-netivit", { x: 12 }, { x: 0, duration: 0.08 }, 3.56);
+
+    // Speech bubble pops right on "ยังอยู่หรอ?" (~3.4s)
+    tl.fromTo("#s2-bubble", { scale: 0.4, opacity: 0, y: 20 }, { scale: 1, opacity: 1, y: 0, duration: 0.35, ease: "back.out(2.2)" }, 3.35);
+
+    window.__timelines["scene2"] = tl;
+  </script>
+</template>

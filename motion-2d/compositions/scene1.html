@@ -1,0 +1,199 @@
+<template>
+  <style>
+    @font-face {
+      font-family: "ThaiSans";
+      src: url("assets/fonts/Sathu.ttf") format("truetype");
+      font-weight: 400 700;
+    }
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      background: radial-gradient(circle at 50% 25%, #162244 0%, #070b18 72%);
+      font-family: "ThaiSans", sans-serif;
+    }
+    #s1-clock-card {
+      position: absolute;
+      top: 150px;
+      left: 50%;
+      margin-left: -320px;
+      width: 640px;
+      padding: 26px 36px;
+      border-radius: 30px;
+      background: rgba(15, 23, 42, 0.88);
+      border: 3px solid #38bdf8;
+      box-shadow: 0 0 42px rgba(56, 189, 248, 0.35);
+      text-align: center;
+      z-index: 5;
+    }
+    #s1-time {
+      font-size: 92px;
+      font-weight: 700;
+      color: #7dd3fc;
+      letter-spacing: 0.04em;
+      line-height: 1;
+      white-space: nowrap;
+    }
+    #s1-loc {
+      margin-top: 10px;
+      font-size: 32px;
+      color: #cbd5e1;
+    }
+    #s1-stage {
+      position: absolute;
+      inset: 0;
+      z-index: 2;
+    }
+    #s1-blackout {
+      position: absolute;
+      inset: 0;
+      background: #020309;
+      opacity: 0;
+      z-index: 6;
+      pointer-events: none;
+    }
+    #s1-dark-eyes {
+      position: absolute;
+      top: 905px;
+      left: 50%;
+      margin-left: -130px;
+      width: 260px;
+      z-index: 8;
+      opacity: 0;
+      pointer-events: none;
+    }
+  </style>
+
+  <div id="root" data-composition-id="scene1" data-width="1080" data-height="1920">
+    <div id="s1-clock-card">
+      <div id="s1-time">03:00 AM</div>
+      <div id="s1-loc">มุมมืด... กำลัง Deploy</div>
+    </div>
+
+    <svg id="s1-stage" viewBox="0 0 1080 1920" width="1080" height="1920">
+      <defs>
+        <linearGradient id="s1-cone" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#fef08a" stop-opacity="0.34" />
+          <stop offset="100%" stop-color="#fef08a" stop-opacity="0" />
+        </linearGradient>
+        <linearGradient id="s1-screen-glow" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0%" stop-color="#38bdf8" />
+          <stop offset="100%" stop-color="#6366f1" />
+        </linearGradient>
+      </defs>
+
+      <!-- Window with night city -->
+      <rect x="110" y="420" width="860" height="440" rx="28" fill="#0b132b" stroke="#1e293b" stroke-width="12" />
+      <circle cx="820" cy="520" r="46" fill="#fef9c3" opacity="0.9" />
+      <rect x="160" y="640" width="110" height="214" fill="#131e3a" />
+      <rect x="300" y="590" width="140" height="264" fill="#0f172a" />
+      <rect x="470" y="670" width="95" height="184" fill="#162344" />
+      <rect x="610" y="610" width="130" height="244" fill="#0f172a" />
+      <rect x="780" y="660" width="140" height="194" fill="#162344" />
+      <line x1="540" y1="420" x2="540" y2="860" stroke="#1e293b" stroke-width="10" />
+
+      <!-- Hanging lamp & cone -->
+      <g id="s1-lamp">
+        <line x1="540" y1="0" x2="540" y2="380" stroke="#334155" stroke-width="10" />
+        <polygon points="455,390 625,390 880,1450 200,1450" fill="url(#s1-cone)" />
+        <path d="M445,390 Q540,320 635,390 Z" fill="#475569" />
+        <ellipse cx="540" cy="390" rx="44" ry="14" fill="#fef08a" />
+      </g>
+
+      <!-- Floating code badge -->
+      <g id="s1-code-badge">
+        <rect x="720" y="760" width="248" height="84" rx="22" fill="#0f172a" stroke="#22d3ee" stroke-width="4" />
+        <text x="844" y="814" text-anchor="middle" fill="#67e8f9" font-size="38" font-weight="700" font-family="ThaiSans">DEPLOY...</text>
+      </g>
+
+      <!-- Cartoon Netivit sitting behind desk -->
+      <g id="s1-netivit">
+        <!-- Shoulders / Blue hoodie -->
+        <path d="M365,1260 Q365,1070 540,1070 Q715,1070 715,1260 Z" fill="#2563eb" />
+        <path d="M475,1080 L540,1150 L605,1080" fill="none" stroke="#93c5fd" stroke-width="12" stroke-linecap="round" />
+        <!-- Head -->
+        <rect x="422" y="820" width="236" height="250" rx="90" fill="#f5c7a3" />
+        <!-- Spiky hair -->
+        <path d="M415,910 Q415,785 540,785 Q665,785 665,910 L650,860 L600,825 L555,850 L510,820 L465,855 L430,835 Z" fill="#1e293b" />
+        <!-- Glasses -->
+        <rect x="450" y="920" width="76" height="58" rx="16" fill="#ffffff" fill-opacity="0.2" stroke="#0f172a" stroke-width="8" />
+        <rect x="554" y="920" width="76" height="58" rx="16" fill="#ffffff" fill-opacity="0.2" stroke="#0f172a" stroke-width="8" />
+        <line x1="526" y1="948" x2="554" y2="948" stroke="#0f172a" stroke-width="8" />
+        <!-- Tired eyes -->
+        <circle cx="488" cy="949" r="13" fill="#0f172a" />
+        <circle cx="592" cy="949" r="13" fill="#0f172a" />
+        <circle cx="493" cy="944" r="4" fill="#ffffff" />
+        <circle cx="597" cy="944" r="4" fill="#ffffff" />
+        <!-- Slight tired mouth -->
+        <path d="M510,1022 Q540,1012 570,1022" fill="none" stroke="#7c2d12" stroke-width="8" stroke-linecap="round" />
+      </g>
+
+      <!-- Office desk -->
+      <rect x="110" y="1240" width="860" height="46" rx="16" fill="#78350f" />
+      <rect x="150" y="1286" width="38" height="320" fill="#451a03" />
+      <rect x="892" y="1286" width="38" height="320" fill="#451a03" />
+
+      <!-- Laptop (back facing viewer with glowing logo) -->
+      <g id="s1-laptop">
+        <rect x="330" y="1065" width="420" height="175" rx="22" fill="#1e293b" stroke="#64748b" stroke-width="6" />
+        <rect x="355" y="1088" width="370" height="128" rx="12" fill="url(#s1-screen-glow)" opacity="0.22" />
+        <circle cx="540" cy="1152" r="26" fill="#38bdf8" opacity="0.9" />
+      </g>
+
+      <!-- Typing hands -->
+      <circle id="s1-hand-l" cx="420" cy="1240" r="26" fill="#f5c7a3" />
+      <circle id="s1-hand-r" cx="660" cy="1240" r="26" fill="#f5c7a3" />
+
+      <!-- Coffee mug + steam -->
+      <g id="s1-mug">
+        <rect x="795" y="1160" width="76" height="80" rx="12" fill="#f8fafc" />
+        <path d="M871,1178 Q905,1178 905,1202 Q905,1224 871,1224" fill="none" stroke="#f8fafc" stroke-width="10" />
+        <path id="s1-steam1" d="M820,1148 Q808,1122 824,1096" fill="none" stroke="#cbd5e1" stroke-width="6" stroke-linecap="round" opacity="0.7" />
+        <path id="s1-steam2" d="M848,1148 Q836,1118 852,1088" fill="none" stroke="#cbd5e1" stroke-width="6" stroke-linecap="round" opacity="0.7" />
+      </g>
+    </svg>
+
+    <div id="s1-blackout"></div>
+    <svg id="s1-dark-eyes" viewBox="0 0 260 110" width="260" height="110">
+      <circle cx="72" cy="55" r="34" fill="#ffffff" />
+      <circle cx="188" cy="55" r="34" fill="#ffffff" />
+      <circle cx="72" cy="55" r="10" fill="#020309" />
+      <circle cx="188" cy="55" r="10" fill="#020309" />
+    </svg>
+  </div>
+
+  <script>
+    const tl = gsap.timeline({ paused: true });
+
+    // Clock & badge entrance
+    tl.fromTo("#s1-clock-card", { y: -40, opacity: 0 }, { y: 0, opacity: 1, duration: 0.45, ease: "back.out(1.6)" }, 0.05);
+    tl.fromTo("#s1-code-badge", { y: 20, opacity: 0 }, { y: 0, opacity: 1, duration: 0.4, ease: "power2.out" }, 0.35);
+    tl.fromTo("#s1-code-badge", { y: 0 }, { y: -18, duration: 1.5, ease: "sine.inOut" }, 0.8);
+    tl.fromTo("#s1-code-badge", { y: -18 }, { y: 0, duration: 1.3, ease: "sine.inOut" }, 2.3);
+
+    // Netivit subtle typing motion
+    tl.fromTo("#s1-hand-l", { y: 0 }, { y: -14, duration: 0.25, ease: "power1.inOut" }, 0.2);
+    tl.fromTo("#s1-hand-l", { y: -14 }, { y: 0, duration: 0.25 }, 0.45);
+    tl.fromTo("#s1-hand-l", { y: 0 }, { y: -14, duration: 0.25 }, 0.9);
+    tl.fromTo("#s1-hand-l", { y: -14 }, { y: 0, duration: 0.25 }, 1.15);
+    tl.fromTo("#s1-hand-r", { y: -10 }, { y: 4, duration: 0.25 }, 0.3);
+    tl.fromTo("#s1-hand-r", { y: 4 }, { y: -14, duration: 0.25 }, 0.6);
+    tl.fromTo("#s1-hand-r", { y: -14 }, { y: 0, duration: 0.25 }, 1.1);
+    tl.fromTo("#s1-steam1", { y: 0, opacity: 0.7 }, { y: -32, opacity: 0, duration: 1.8, ease: "power1.out" }, 0.3);
+    tl.fromTo("#s1-steam2", { y: 0, opacity: 0.7 }, { y: -38, opacity: 0, duration: 1.9, ease: "power1.out" }, 0.8);
+
+    // Subtle netivit breathing / nod
+    tl.fromTo("#s1-netivit", { y: 0 }, { y: 10, duration: 1.6, ease: "sine.inOut" }, 0.2);
+    tl.fromTo("#s1-netivit", { y: 10 }, { y: 0, duration: 1.6, ease: "sine.inOut" }, 1.8);
+
+    // Flicker & blackout right on "ไฟก็ดับพรึ่บ!" (~2.9s - 3.5s)
+    tl.fromTo("#s1-lamp", { opacity: 1 }, { opacity: 0.15, duration: 0.08 }, 2.9);
+    tl.fromTo("#s1-lamp", { opacity: 0.15 }, { opacity: 0.95, duration: 0.08 }, 3.0);
+    tl.fromTo("#s1-lamp", { opacity: 0.95 }, { opacity: 0.1, duration: 0.08 }, 3.16);
+    tl.fromTo("#s1-lamp", { opacity: 0.1 }, { opacity: 0.0, duration: 0.12 }, 3.35);
+    tl.fromTo("#s1-blackout", { opacity: 0 }, { opacity: 0.92, duration: 0.2, ease: "power2.in" }, 3.35);
+    tl.fromTo("#s1-dark-eyes", { opacity: 0, scale: 0.7 }, { opacity: 1, scale: 1.05, duration: 0.25, ease: "back.out(2)" }, 3.48);
+
+    window.__timelines["scene1"] = tl;
+  </script>
+</template>

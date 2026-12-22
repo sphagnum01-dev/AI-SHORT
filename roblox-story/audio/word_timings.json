@@ -1,0 +1,1392 @@
+{
+  "title": "ในบริษัทนี้... 100% ตลอดเวลา",
+  "voice": "th-TH-NiwatNeural",
+  "rate": "+12%",
+  "fps": 30,
+  "total_duration": 34.896,
+  "total_frames": 1047,
+  "shots": [
+    {
+      "id": 1,
+      "name": "establishing_hallway",
+      "text": "ในบริษัทนี้ ทุกคนจะมีตัวเลข พลังทำงาน ลอยอยู่บนหัว",
+      "caption_chunks": [
+        "ในบริษัทนี้",
+        "ทุกคนจะมีตัวเลข",
+        "พลังทำงาน",
+        "ลอยอยู่บนหัว"
+      ],
+      "camera": {
+        "type": "wide_hallway",
+        "movement": "push_in"
+      },
+      "scene_action": "พนักงานเดินในโถงออฟฟิศพร้อมเลขเรืองแสง 82%, 91% ลอยบนหัว",
+      "characters": [
+        "coworker_1",
+        "coworker_2",
+        "netivit"
+      ],
+      "expression": "neutral",
+      "badge_highlight": "82% / 91%",
+      "start": 0.0,
+      "end": 3.792,
+      "duration": 3.792,
+      "start_frame": 1,
+      "end_frame": 114,
+      "words": [
+        {
+          "type": "WordBoundary",
+          "text": "ใน",
+          "start": 0.095,
+          "end": 0.262,
+          "local_start": 0.095,
+          "local_end": 0.262
+        },
+        {
+          "type": "WordBoundary",
+          "text": "บริษัท",
+          "start": 0.307,
+          "end": 0.608,
+          "local_start": 0.307,
+          "local_end": 0.608
+        },
+        {
+          "type": "WordBoundary",
+          "text": "นี้",
+          "start": 0.619,
+          "end": 0.708,
+          "local_start": 0.619,
+          "local_end": 0.708
+        },
+        {
+          "type": "WordBoundary",
+          "text": "ทุก",
+          "start": 0.742,
+          "end": 0.865,
+          "local_start": 0.742,
+          "local_end": 0.865
+        },
+        {
+          "type": "WordBoundary",
+          "text": "คน",
+          "start": 0.876,
+          "end": 1.088,
+          "local_start": 0.876,
+          "local_end": 1.088
+        },
+        {
+          "type": "WordBoundary",
+          "text": "จะ",
+          "start": 1.099,
+          "end": 1.188,
+          "local_start": 1.099,
+          "local_end": 1.188
+        },
+        {
+          "type": "WordBoundary",
+          "text": "มี",
+          "start": 1.2,
+          "end": 1.3,
+          "local_start": 1.2,
+          "local_end": 1.3
+        },
+        {
+          "type": "WordBoundary",
+          "text": "ตัว",
+          "start": 1.345,
+          "end": 1.456,
+          "local_start": 1.345,
+          "local_end": 1.456
+        },
+        {
+          "type": "WordBoundary",
+          "text": "เลข",
+          "start": 1.456,
+          "end": 1.635,
+          "local_start": 1.456,
+          "local_end": 1.635
+        },
+        {
+          "type": "WordBoundary",
+          "text": "พลัง",
+          "start": 1.657,
+          "end": 1.891,
+          "local_start": 1.657,
+          "local_end": 1.891
+        },
+        {
+          "type": "WordBoundary",
+          "text": "ทำ",
+          "start": 1.903,
+          "end": 2.037,
+          "local_start": 1.903,
+          "local_end": 2.037
+        },
+        {
+          "type": "WordBoundary",
+          "text": "งาน",
+          "start": 2.07,
+          "end": 2.215,
+          "local_start": 2.07,
+          "local_end": 2.215
+        },
+        {
+          "type": "WordBoundary",
+          "text": "ลอย",
+          "start": 2.215,
+          "end": 2.405,
+          "local_start": 2.215,
+          "local_end": 2.405
+        },
+        {
+          "type": "WordBoundary",
+          "text": "อยู่",
+          "start": 2.438,
+          "end": 2.561,
+          "local_start": 2.438,
+          "local_end": 2.561
+        },
+        {
+          "type": "WordBoundary",
+          "text": "บน",
+          "start": 2.561,
+          "end": 2.706,
+          "local_start": 2.561,
+          "local_end": 2.706
+        },
+        {
+          "type": "WordBoundary",
+          "text": "หัว",
+          "start": 2.717,
+          "end": 3.008,
+          "local_start": 2.717,
+          "local_end": 3.008
+        }
+      ],
+      "captions": [
+        {
+          "text": "ในบริษัทนี้ทุก",
+          "start": 0.095,
+          "end": 0.865
+        },
+        {
+          "text": "คนจะมีตัว",
+          "start": 0.876,
+          "end": 1.456
+        },
+        {
+          "text": "เลขพลังทำงาน",
+          "start": 1.456,
+          "end": 2.215
+        },
+        {
+          "text": "ลอยอยู่บนหัว",
+          "start": 2.215,
+          "end": 3.008
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "boss_flex",
+      "text": "หัวหน้าสุวิทย์พงษ์มีตั้ง 95 เปอร์เซ็นต์ ใครเห็นก็ต้องหลีกทางให้",
+      "caption_chunks": [
+        "หัวหน้าสุวิทย์พงษ์",
+        "มีตั้ง 95%",
+        "ใครเห็นก็ต้อง",
+        "หลีกทางให้"
+      ],
+      "camera": {
+        "type": "medium_low_angle",
+        "movement": "slow_tilt_up"
+      },
+      "scene_action": "หัวหน้าสุวิทย์พงษ์ใส่สูทเนกไท เลขทอง 95% ลอยบนหัว",
+      "characters": [
+        "suwitpong"
+      ],
+      "expression": "proud",
+      "badge_highlight": "95%",
+      "start": 3.792,
+      "end": 7.848,
+      "duration": 4.056,
+      "start_frame": 115,
+      "end_frame": 235,
+      "words": [
+        {
+          "type": "WordBoundary",
+          "text": "หัวหน้า",
+          "start": 3.887,
+          "end": 4.177,
+          "local_start": 0.095,
+          "local_end": 0.385
+        },
+        {
+          "type": "WordBoundary",
+          "text": "สุวิทย์พงษ์",
+          "start": 4.188,
+          "end": 4.634,
+          "local_start": 0.396,
+          "local_end": 0.842
+        },
+        {
+          "type": "WordBoundary",
+          "text": "มี",
+          "start": 4.634,
+          "end": 4.746,
+          "local_start": 0.842,
+          "local_end": 0.954
+        },
+        {
+          "type": "WordBoundary",
+          "text": "ตั้ง",
+          "start": 4.802,
+          "end": 4.98,
+          "local_start": 1.01,
+          "local_end": 1.188
+        },
+        {
+          "type": "WordBoundary",
+          "text": "95",
+          "start": 4.992,
+          "end": 5.427,
+          "local_start": 1.2,
+          "local_end": 1.635
+        },
+        {
+          "type": "WordBoundary",
+          "text": "เปอร์เซ็นต์",
+          "start": 5.449,
+          "end": 5.706,
+          "local_start": 1.657,
+          "local_end": 1.914
+        },
+        {
+          "type": "WordBoundary",
+          "text": "ใคร",
+          "start": 5.75,
+          "end": 5.907,
+          "local_start": 1.958,
+          "local_end": 2.115
+        },
+        {
+          "type": "WordBoundary",
+          "text": "เห็น",
+          "start": 5.918,
+          "end": 6.108,
+          "local_start": 2.126,
+          "local_end": 2.316
+        },
+        {
+          "type": "WordBoundary",
+          "text": "ก็",
+          "start": 6.13,
+          "end": 6.253,
+          "local_start": 2.338,
+          "local_end": 2.461
+        },
+        {
+          "type": "WordBoundary",
+          "text": "ต้อง",
+          "start": 6.309,
+          "end": 6.409,
+          "local_start": 2.517,
+          "local_end": 2.617
+        },
+        {
+          "type": "WordBoundary",
+          "text": "หลีก",
+          "start": 6.409,
+          "end": 6.554,
+          "local_start": 2.617,
+          "local_end": 2.762
+        },
+        {
+          "type": "WordBoundary",
+          "text": "ทาง",
+          "start": 6.576,
+          "end": 6.766,
+          "local_start": 2.784,
+          "local_end": 2.974
+        },
+        {
+          "type": "WordBoundary",
+          "text": "ให้",
+          "start": 6.766,
+          "end": 7.056,
+          "local_start": 2.974,
+          "local_end": 3.264
+        }
+      ],
+      "captions": [
+        {
+          "text": "หัวหน้าสุวิทย์พงษ์มีตั้ง",
+          "start": 3.887,
+          "end": 4.98
+        },
+        {
+          "text": "95 เปอร์เซ็นต์ใครเห็น",
+          "start": 4.992,
+          "end": 6.108
+        },
+        {
+          "text": "ก็ต้องหลีกทาง",
+          "start": 6.13,
+          "end": 6.766
+        },
+        {
+          "text": "ให้",
+          "start": 6.766,
+          "end": 7.056
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "mc_hero",
+      "text": "แต่มีอยู่คนหนึ่ง... เนติวิทย์ ตัวเลขบนหัวพุ่ง 100 เปอร์เซ็นต์ทุกวัน",
+      "caption_chunks": [
+        "แต่มีอยู่คนหนึ่ง...",
+        "เนติวิทย์!",
+        "ตัวเลขพุ่ง 100%",
+        "ทุกวัน!"
+      ],
+      "camera": {
+        "type": "hero_low_angle",
+        "movement": "zoom_in"
+      },
+      "scene_action": "เนติวิทย์เปิดตัวพร้อมเลขนีออน 100% สว่างจ้า",
+      "characters": [
+        "netivit"
+      ],
+      "expression": "calm_cool",
+      "badge_highlight": "100%",
+      "start": 7.848,
+      "end": 11.952,
+      "duration": 4.104,
+      "start_frame": 236,
+      "end_frame": 359,
+      "words": [
+        {
+          "type": "WordBoundary",
+          "text": "แต่",
+          "start": 7.943,
+          "end": 8.11,
+          "local_start": 0.095,
+          "local_end": 0.262
+        },
+        {
+          "type": "WordBoundary",
+          "text": "มี",
+          "start": 8.121,
+          "end": 8.222,
+          "local_start": 0.273,
+          "local_end": 0.374
+        },
+        {
+          "type": "WordBoundary",
+          "text": "อยู่",
+          "start": 8.255,
+          "end": 8.423,
+          "local_start": 0.407,
+          "local_end": 0.575
+        },
+        {
+          "type": "WordBoundary",
+          "text": "คน",
+          "start": 8.423,
+          "end": 8.534,
+          "local_start": 0.575,
+          "local_end": 0.686
+        },
+        {
+          "type": "WordBoundary",
+          "text": "หนึ่ง",
+          "start": 8.534,
+          "end": 8.769,
+          "local_start": 0.686,
+          "local_end": 0.921
+        },
+        {
+          "type": "WordBoundary",
+          "text": "เนติวิทย์",
+          "start": 8.88,
+          "end": 9.248,
+          "local_start": 1.032,
+          "local_end": 1.4
+        },
+        {
+          "type": "WordBoundary",
+          "text": "ตัว",
+          "start": 9.293,
+          "end": 9.405,
+          "local_start": 1.445,
+          "local_end": 1.557
+        },
+        {
+          "type": "WordBoundary",
+          "text": "เลข",
+          "start": 9.405,
+          "end": 9.583,
+          "local_start": 1.557,
+          "local_end": 1.735
+        },
+        {
+          "type": "WordBoundary",
+          "text": "บน",
+          "start": 9.65,
+          "end": 9.784,
+          "local_start": 1.802,
+          "local_end": 1.936
+        },
+        {
+          "type": "WordBoundary",
+          "text": "หัว",
+          "start": 9.795,
+          "end": 9.907,
+          "local_start": 1.947,
+          "local_end": 2.059
+        },
+        {
+          "type": "WordBoundary",
+          "text": "พุ่ง",
+          "start": 9.963,
+          "end": 10.152,
+          "local_start": 2.115,
+          "local_end": 2.304
+        },
+        {
+          "type": "WordBoundary",
+          "text": "100",
+          "start": 10.152,
+          "end": 10.487,
+          "local_start": 2.304,
+          "local_end": 2.639
+        },
+        {
+          "type": "WordBoundary",
+          "text": "เปอร์เซ็นต์",
+          "start": 10.521,
+          "end": 10.733,
+          "local_start": 2.673,
+          "local_end": 2.885
+        },
+        {
+          "type": "WordBoundary",
+          "text": "ทุก",
+          "start": 10.744,
+          "end": 10.856,
+          "local_start": 2.896,
+          "local_end": 3.008
+        },
+        {
+          "type": "WordBoundary",
+          "text": "วัน",
+          "start": 10.889,
+          "end": 11.179,
+          "local_start": 3.041,
+          "local_end": 3.331
+        }
+      ],
+      "captions": [
+        {
+          "text": "แต่มีอยู่คน",
+          "start": 7.943,
+          "end": 8.534
+        },
+        {
+          "text": "หนึ่งเนติวิทย์ตัวเลข",
+          "start": 8.534,
+          "end": 9.583
+        },
+        {
+          "text": "บนหัวพุ่ง 100",
+          "start": 9.65,
+          "end": 10.487
+        },
+        {
+          "text": "เปอร์เซ็นต์ทุกวัน",
+          "start": 10.521,
+          "end": 11.179
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "coworkers_shock",
+      "text": "ทั้งออฟฟิศยกให้เขาเป็นเทพเจ้าแห่งความขยัน ไม่เคยลุกจากโต๊ะเลยสักนาที",
+      "caption_chunks": [
+        "ทั้งออฟฟิศยกให้",
+        "เป็นเทพเจ้าความขยัน",
+        "ไม่เคยลุกจากโต๊ะ",
+        "เลยสักนาที"
+      ],
+      "camera": {
+        "type": "reaction_two_shot",
+        "movement": "subtle_shake"
+      },
+      "scene_action": "เพื่อนร่วมงาน 2 คนหันมามองตาโตอึ้ง",
+      "characters": [
+        "coworker_1",
+        "coworker_2"
+      ],
+      "expression": "shocked",
+      "badge_highlight": "82% / 91%",
+      "start": 11.952,
+      "end": 16.752,
+      "duration": 4.8,
+      "start_frame": 360,
+      "end_frame": 503,
+      "words": [
+        {
+          "type": "WordBoundary",
+          "text": "ทั้ง",
+          "start": 12.047,
+          "end": 12.247,
+          "local_start": 0.095,
+          "local_end": 0.295
+        },
+        {
+          "type": "WordBoundary",
+          "text": "ออฟฟิศ",
+          "start": 12.248,
+          "end": 12.538,
+          "local_start": 0.296,
+          "local_end": 0.586
+        },
+        {
+          "type": "WordBoundary",
+          "text": "ยก",
+          "start": 12.582,
+          "end": 12.739,
+          "local_start": 0.63,
+          "local_end": 0.787
+        },
+        {
+          "type": "WordBoundary",
+          "text": "ให้",
+          "start": 12.75,
+          "end": 12.85,
+          "local_start": 0.798,
+          "local_end": 0.898
+        },
+        {
+          "type": "WordBoundary",
+          "text": "เขา",
+          "start": 12.884,
+          "end": 13.029,
+          "local_start": 0.932,
+          "local_end": 1.077
+        },
+        {
+          "type": "WordBoundary",
+          "text": "เป็น",
+          "start": 13.062,
+          "end": 13.152,
+          "local_start": 1.11,
+          "local_end": 1.2
+        },
+        {
+          "type": "WordBoundary",
+          "text": "เทพเจ้า",
+          "start": 13.174,
+          "end": 13.553,
+          "local_start": 1.222,
+          "local_end": 1.601
+        },
+        {
+          "type": "WordBoundary",
+          "text": "แห่ง",
+          "start": 13.565,
+          "end": 13.743,
+          "local_start": 1.613,
+          "local_end": 1.791
+        },
+        {
+          "type": "WordBoundary",
+          "text": "ความ",
+          "start": 13.765,
+          "end": 13.91,
+          "local_start": 1.813,
+          "local_end": 1.958
+        },
+        {
+          "type": "WordBoundary",
+          "text": "ขยัน",
+          "start": 13.933,
+          "end": 14.435,
+          "local_start": 1.981,
+          "local_end": 2.483
+        },
+        {
+          "type": "WordBoundary",
+          "text": "ไม่",
+          "start": 14.524,
+          "end": 14.614,
+          "local_start": 2.572,
+          "local_end": 2.662
+        },
+        {
+          "type": "WordBoundary",
+          "text": "เคย",
+          "start": 14.658,
+          "end": 14.781,
+          "local_start": 2.706,
+          "local_end": 2.829
+        },
+        {
+          "type": "WordBoundary",
+          "text": "ลุก",
+          "start": 14.792,
+          "end": 14.937,
+          "local_start": 2.84,
+          "local_end": 2.985
+        },
+        {
+          "type": "WordBoundary",
+          "text": "จาก",
+          "start": 14.96,
+          "end": 15.093,
+          "local_start": 3.008,
+          "local_end": 3.141
+        },
+        {
+          "type": "WordBoundary",
+          "text": "โต๊ะ",
+          "start": 15.138,
+          "end": 15.216,
+          "local_start": 3.186,
+          "local_end": 3.264
+        },
+        {
+          "type": "WordBoundary",
+          "text": "เลย",
+          "start": 15.227,
+          "end": 15.339,
+          "local_start": 3.275,
+          "local_end": 3.387
+        },
+        {
+          "type": "WordBoundary",
+          "text": "สัก",
+          "start": 15.339,
+          "end": 15.518,
+          "local_start": 3.387,
+          "local_end": 3.566
+        },
+        {
+          "type": "WordBoundary",
+          "text": "นาที",
+          "start": 15.529,
+          "end": 15.964,
+          "local_start": 3.577,
+          "local_end": 4.012
+        }
+      ],
+      "captions": [
+        {
+          "text": "ทั้งออฟฟิศยกให้",
+          "start": 12.047,
+          "end": 12.85
+        },
+        {
+          "text": "เขาเป็นเทพเจ้าแห่ง",
+          "start": 12.884,
+          "end": 13.743
+        },
+        {
+          "text": "ความขยันไม่เคย",
+          "start": 13.765,
+          "end": 14.781
+        },
+        {
+          "text": "ลุกจากโต๊ะเลย",
+          "start": 14.792,
+          "end": 15.339
+        },
+        {
+          "text": "สักนาที",
+          "start": 15.339,
+          "end": 15.964
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "boss_sneak",
+      "text": "จนวันหนึ่ง หัวหน้าสุวิทย์พงษ์ทนสงสัยไม่ไหว เดินย่องมาแอบดูหน้าจอของเนติวิทย์",
+      "caption_chunks": [
+        "จนวันหนึ่ง...",
+        "หัวหน้าสุวิทย์พงษ์",
+        "เดินย่องมาแอบดู",
+        "หน้าจอของเนติวิทย์"
+      ],
+      "camera": {
+        "type": "over_the_shoulder",
+        "movement": "sneak_dolly"
+      },
+      "scene_action": "สุวิทย์พงษ์ย่องเข้าด้านหลังโต๊ะทำงานของเนติวิทย์",
+      "characters": [
+        "suwitpong",
+        "netivit"
+      ],
+      "expression": "suspicious",
+      "badge_highlight": "95% vs 100%",
+      "start": 16.752,
+      "end": 21.744,
+      "duration": 4.992,
+      "start_frame": 504,
+      "end_frame": 652,
+      "words": [
+        {
+          "type": "WordBoundary",
+          "text": "จน",
+          "start": 16.847,
+          "end": 17.025,
+          "local_start": 0.095,
+          "local_end": 0.273
+        },
+        {
+          "type": "WordBoundary",
+          "text": "วัน",
+          "start": 17.059,
+          "end": 17.181,
+          "local_start": 0.307,
+          "local_end": 0.429
+        },
+        {
+          "type": "WordBoundary",
+          "text": "หนึ่ง",
+          "start": 17.181,
+          "end": 17.371,
+          "local_start": 0.429,
+          "local_end": 0.619
+        },
+        {
+          "type": "WordBoundary",
+          "text": "หัวหน้า",
+          "start": 17.393,
+          "end": 17.672,
+          "local_start": 0.641,
+          "local_end": 0.92
+        },
+        {
+          "type": "WordBoundary",
+          "text": "สุวิทย์พงษ์",
+          "start": 17.684,
+          "end": 18.119,
+          "local_start": 0.932,
+          "local_end": 1.367
+        },
+        {
+          "type": "WordBoundary",
+          "text": "ทน",
+          "start": 18.164,
+          "end": 18.309,
+          "local_start": 1.412,
+          "local_end": 1.557
+        },
+        {
+          "type": "WordBoundary",
+          "text": "สงสัย",
+          "start": 18.309,
+          "end": 18.766,
+          "local_start": 1.557,
+          "local_end": 2.014
+        },
+        {
+          "type": "WordBoundary",
+          "text": "ไม่",
+          "start": 18.945,
+          "end": 19.034,
+          "local_start": 2.193,
+          "local_end": 2.282
+        },
+        {
+          "type": "WordBoundary",
+          "text": "ไหว",
+          "start": 19.079,
+          "end": 19.224,
+          "local_start": 2.327,
+          "local_end": 2.472
+        },
+        {
+          "type": "WordBoundary",
+          "text": "เดิน",
+          "start": 19.269,
+          "end": 19.425,
+          "local_start": 2.517,
+          "local_end": 2.673
+        },
+        {
+          "type": "WordBoundary",
+          "text": "ย่อง",
+          "start": 19.458,
+          "end": 19.581,
+          "local_start": 2.706,
+          "local_end": 2.829
+        },
+        {
+          "type": "WordBoundary",
+          "text": "มา",
+          "start": 19.581,
+          "end": 19.715,
+          "local_start": 2.829,
+          "local_end": 2.963
+        },
+        {
+          "type": "WordBoundary",
+          "text": "แอบ",
+          "start": 19.726,
+          "end": 19.894,
+          "local_start": 2.974,
+          "local_end": 3.142
+        },
+        {
+          "type": "WordBoundary",
+          "text": "ดู",
+          "start": 19.927,
+          "end": 20.027,
+          "local_start": 3.175,
+          "local_end": 3.275
+        },
+        {
+          "type": "WordBoundary",
+          "text": "หน้าจอ",
+          "start": 20.039,
+          "end": 20.373,
+          "local_start": 3.287,
+          "local_end": 3.621
+        },
+        {
+          "type": "WordBoundary",
+          "text": "ของ",
+          "start": 20.418,
+          "end": 20.541,
+          "local_start": 3.666,
+          "local_end": 3.789
+        },
+        {
+          "type": "WordBoundary",
+          "text": "เนติวิทย์",
+          "start": 20.541,
+          "end": 20.943,
+          "local_start": 3.789,
+          "local_end": 4.191
+        }
+      ],
+      "captions": [
+        {
+          "text": "จนวันหนึ่งหัวหน้า",
+          "start": 16.847,
+          "end": 17.672
+        },
+        {
+          "text": "สุวิทย์พงษ์ทนสงสัยไม่",
+          "start": 17.684,
+          "end": 19.034
+        },
+        {
+          "text": "ไหวเดินย่องมา",
+          "start": 19.079,
+          "end": 19.715
+        },
+        {
+          "text": "แอบดูหน้าจอของ",
+          "start": 19.726,
+          "end": 20.541
+        },
+        {
+          "text": "เนติวิทย์",
+          "start": 20.541,
+          "end": 20.943
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "monitor_reveal",
+      "text": "ปรากฏว่ามือเขาไม่ได้แตะคีย์บอร์ดเลย... เขาสั่ง AI Agent รันงานให้หมด ส่วนตัวเองนั่งจิบชานมไข่มุก!",
+      "caption_chunks": [
+        "มือไม่ได้แตะคีย์บอร์ดเลย!",
+        "เขาสั่ง AI Agent",
+        "รันงานให้หมด",
+        "ส่วนตัวเองจิบชานมไข่มุก!"
+      ],
+      "camera": {
+        "type": "closeup_monitor_pan",
+        "movement": "pan_to_mc"
+      },
+      "scene_action": "จอขึ้น AI AGENT: 100% แพนกล้องไปหาเนติวิทย์เอนหลังถือแก้วชานมไข่มุก",
+      "characters": [
+        "netivit"
+      ],
+      "expression": "chill_smile",
+      "badge_highlight": "AI AGENT: 100%",
+      "start": 21.744,
+      "end": 28.104,
+      "duration": 6.36,
+      "start_frame": 653,
+      "end_frame": 843,
+      "words": [
+        {
+          "type": "WordBoundary",
+          "text": "ปรากฏ",
+          "start": 21.839,
+          "end": 22.14,
+          "local_start": 0.095,
+          "local_end": 0.396
+        },
+        {
+          "type": "WordBoundary",
+          "text": "ว่า",
+          "start": 22.173,
+          "end": 22.319,
+          "local_start": 0.429,
+          "local_end": 0.575
+        },
+        {
+          "type": "WordBoundary",
+          "text": "มือ",
+          "start": 22.341,
+          "end": 22.453,
+          "local_start": 0.597,
+          "local_end": 0.709
+        },
+        {
+          "type": "WordBoundary",
+          "text": "เขา",
+          "start": 22.475,
+          "end": 22.698,
+          "local_start": 0.731,
+          "local_end": 0.954
+        },
+        {
+          "type": "WordBoundary",
+          "text": "ไม่",
+          "start": 22.743,
+          "end": 22.843,
+          "local_start": 0.999,
+          "local_end": 1.099
+        },
+        {
+          "type": "WordBoundary",
+          "text": "ได้",
+          "start": 22.854,
+          "end": 22.955,
+          "local_start": 1.11,
+          "local_end": 1.211
+        },
+        {
+          "type": "WordBoundary",
+          "text": "แตะ",
+          "start": 22.988,
+          "end": 23.089,
+          "local_start": 1.244,
+          "local_end": 1.345
+        },
+        {
+          "type": "WordBoundary",
+          "text": "คีย์บอร์ด",
+          "start": 23.122,
+          "end": 23.423,
+          "local_start": 1.378,
+          "local_end": 1.679
+        },
+        {
+          "type": "WordBoundary",
+          "text": "เลย",
+          "start": 23.423,
+          "end": 23.635,
+          "local_start": 1.679,
+          "local_end": 1.891
+        },
+        {
+          "type": "WordBoundary",
+          "text": "เขา",
+          "start": 23.903,
+          "end": 24.026,
+          "local_start": 2.159,
+          "local_end": 2.282
+        },
+        {
+          "type": "WordBoundary",
+          "text": "สั่ง",
+          "start": 24.026,
+          "end": 24.238,
+          "local_start": 2.282,
+          "local_end": 2.494
+        },
+        {
+          "type": "WordBoundary",
+          "text": "AI",
+          "start": 24.249,
+          "end": 24.595,
+          "local_start": 2.505,
+          "local_end": 2.851
+        },
+        {
+          "type": "WordBoundary",
+          "text": "Agent",
+          "start": 24.662,
+          "end": 25.075,
+          "local_start": 2.918,
+          "local_end": 3.331
+        },
+        {
+          "type": "WordBoundary",
+          "text": "รันงาน",
+          "start": 25.198,
+          "end": 25.533,
+          "local_start": 3.454,
+          "local_end": 3.789
+        },
+        {
+          "type": "WordBoundary",
+          "text": "ให้",
+          "start": 25.533,
+          "end": 25.633,
+          "local_start": 3.789,
+          "local_end": 3.889
+        },
+        {
+          "type": "WordBoundary",
+          "text": "หมด",
+          "start": 25.656,
+          "end": 25.767,
+          "local_start": 3.912,
+          "local_end": 4.023
+        },
+        {
+          "type": "WordBoundary",
+          "text": "ส่วนตัวเอง",
+          "start": 25.767,
+          "end": 26.303,
+          "local_start": 4.023,
+          "local_end": 4.559
+        },
+        {
+          "type": "WordBoundary",
+          "text": "นั่ง",
+          "start": 26.392,
+          "end": 26.56,
+          "local_start": 4.648,
+          "local_end": 4.816
+        },
+        {
+          "type": "WordBoundary",
+          "text": "จิบ",
+          "start": 26.571,
+          "end": 26.705,
+          "local_start": 4.827,
+          "local_end": 4.961
+        },
+        {
+          "type": "WordBoundary",
+          "text": "ชานมไข่มุก",
+          "start": 26.716,
+          "end": 27.341,
+          "local_start": 4.972,
+          "local_end": 5.597
+        }
+      ],
+      "captions": [
+        {
+          "text": "ปรากฏว่ามือเขา",
+          "start": 21.839,
+          "end": 22.698
+        },
+        {
+          "text": "ไม่ได้แตะคีย์บอร์ด",
+          "start": 22.743,
+          "end": 23.423
+        },
+        {
+          "text": "เลยเขาสั่ง AI",
+          "start": 23.423,
+          "end": 24.595
+        },
+        {
+          "text": "Agent รันงานให้หมด",
+          "start": 24.662,
+          "end": 25.767
+        },
+        {
+          "text": "ส่วนตัวเองนั่งจิบชานมไข่มุก",
+          "start": 25.767,
+          "end": 27.341
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "name": "boss_shock",
+      "text": "หัวหน้าสุวิทย์พงษ์อึ้งไปสามวิ ก่อนจะกระซิบข้างหูเนติวิทย์ว่า...",
+      "caption_chunks": [
+        "หัวหน้าสุวิทย์พงษ์",
+        "อึ้งไปสามวิ...",
+        "ก่อนกระซิบข้างหู",
+        "เนติวิทย์ว่า..."
+      ],
+      "camera": {
+        "type": "dramatic_zoom_in",
+        "movement": "crash_zoom"
+      },
+      "scene_action": "หน้าสุวิทย์พงษ์ช็อก พร้อมแสงแดงกระพริบ",
+      "characters": [
+        "suwitpong"
+      ],
+      "expression": "stunned",
+      "badge_highlight": "95% -> ??",
+      "start": 28.104,
+      "end": 32.136,
+      "duration": 4.032,
+      "start_frame": 844,
+      "end_frame": 964,
+      "words": [
+        {
+          "type": "WordBoundary",
+          "text": "หัวหน้า",
+          "start": 28.199,
+          "end": 28.511,
+          "local_start": 0.095,
+          "local_end": 0.407
+        },
+        {
+          "type": "WordBoundary",
+          "text": "สุวิทย์พงษ์",
+          "start": 28.522,
+          "end": 29.047,
+          "local_start": 0.418,
+          "local_end": 0.943
+        },
+        {
+          "type": "WordBoundary",
+          "text": "อึ้ง",
+          "start": 29.08,
+          "end": 29.192,
+          "local_start": 0.976,
+          "local_end": 1.088
+        },
+        {
+          "type": "WordBoundary",
+          "text": "ไป",
+          "start": 29.237,
+          "end": 29.315,
+          "local_start": 1.133,
+          "local_end": 1.211
+        },
+        {
+          "type": "WordBoundary",
+          "text": "สาม",
+          "start": 29.315,
+          "end": 29.527,
+          "local_start": 1.211,
+          "local_end": 1.423
+        },
+        {
+          "type": "WordBoundary",
+          "text": "วิ",
+          "start": 29.549,
+          "end": 29.661,
+          "local_start": 1.445,
+          "local_end": 1.557
+        },
+        {
+          "type": "WordBoundary",
+          "text": "ก่อน",
+          "start": 29.683,
+          "end": 29.884,
+          "local_start": 1.579,
+          "local_end": 1.78
+        },
+        {
+          "type": "WordBoundary",
+          "text": "จะ",
+          "start": 29.895,
+          "end": 30.007,
+          "local_start": 1.791,
+          "local_end": 1.903
+        },
+        {
+          "type": "WordBoundary",
+          "text": "กระซิบ",
+          "start": 30.018,
+          "end": 30.297,
+          "local_start": 1.914,
+          "local_end": 2.193
+        },
+        {
+          "type": "WordBoundary",
+          "text": "ข้าง",
+          "start": 30.319,
+          "end": 30.509,
+          "local_start": 2.215,
+          "local_end": 2.405
+        },
+        {
+          "type": "WordBoundary",
+          "text": "หู",
+          "start": 30.52,
+          "end": 30.654,
+          "local_start": 2.416,
+          "local_end": 2.55
+        },
+        {
+          "type": "WordBoundary",
+          "text": "เนติวิทย์",
+          "start": 30.665,
+          "end": 31.033,
+          "local_start": 2.561,
+          "local_end": 2.929
+        },
+        {
+          "type": "WordBoundary",
+          "text": "ว่า",
+          "start": 31.067,
+          "end": 31.346,
+          "local_start": 2.963,
+          "local_end": 3.242
+        }
+      ],
+      "captions": [
+        {
+          "text": "หัวหน้าสุวิทย์พงษ์อึ้งไป",
+          "start": 28.199,
+          "end": 29.315
+        },
+        {
+          "text": "สามวิก่อนจะ",
+          "start": 29.315,
+          "end": 30.007
+        },
+        {
+          "text": "กระซิบข้างหูเนติวิทย์",
+          "start": 30.018,
+          "end": 31.033
+        },
+        {
+          "text": "ว่า",
+          "start": 31.067,
+          "end": 31.346
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "name": "punchline",
+      "text": "เนติวิทย์... พรุ่งนี้ช่วยสอนพี่ใช้ด้วยนะ!",
+      "caption_chunks": [
+        "เนติวิทย์...",
+        "พรุ่งนี้ช่วยสอนพี่",
+        "ใช้ด้วยนะ!"
+      ],
+      "camera": {
+        "type": "punchline_two_shot",
+        "movement": "pull_back_hold"
+      },
+      "scene_action": "สุวิทย์พงษ์ยิ้มกว้างโน้มตัวกระซิบ เนติวิทย์ยิ้มมุมปากชูแก้วชานม",
+      "characters": [
+        "suwitpong",
+        "netivit"
+      ],
+      "expression": "happy_smirk",
+      "badge_highlight": "100% + AI",
+      "start": 32.136,
+      "end": 34.896,
+      "duration": 2.76,
+      "start_frame": 965,
+      "end_frame": 1047,
+      "words": [
+        {
+          "type": "WordBoundary",
+          "text": "เนติวิทย์",
+          "start": 32.231,
+          "end": 32.621,
+          "local_start": 0.095,
+          "local_end": 0.485
+        },
+        {
+          "type": "WordBoundary",
+          "text": "พรุ่ง",
+          "start": 32.755,
+          "end": 32.923,
+          "local_start": 0.619,
+          "local_end": 0.787
+        },
+        {
+          "type": "WordBoundary",
+          "text": "นี้",
+          "start": 32.934,
+          "end": 33.045,
+          "local_start": 0.798,
+          "local_end": 0.909
+        },
+        {
+          "type": "WordBoundary",
+          "text": "ช่วย",
+          "start": 33.068,
+          "end": 33.246,
+          "local_start": 0.932,
+          "local_end": 1.11
+        },
+        {
+          "type": "WordBoundary",
+          "text": "สอน",
+          "start": 33.246,
+          "end": 33.458,
+          "local_start": 1.11,
+          "local_end": 1.322
+        },
+        {
+          "type": "WordBoundary",
+          "text": "พี่",
+          "start": 33.469,
+          "end": 33.548,
+          "local_start": 1.333,
+          "local_end": 1.412
+        },
+        {
+          "type": "WordBoundary",
+          "text": "ใช้",
+          "start": 33.57,
+          "end": 33.748,
+          "local_start": 1.434,
+          "local_end": 1.612
+        },
+        {
+          "type": "WordBoundary",
+          "text": "ด้วย",
+          "start": 33.771,
+          "end": 33.882,
+          "local_start": 1.635,
+          "local_end": 1.746
+        },
+        {
+          "type": "WordBoundary",
+          "text": "นะ",
+          "start": 33.894,
+          "end": 34.106,
+          "local_start": 1.758,
+          "local_end": 1.97
+        }
+      ],
+      "captions": [
+        {
+          "text": "เนติวิทย์พรุ่งนี้ช่วย",
+          "start": 32.231,
+          "end": 33.246
+        },
+        {
+          "text": "สอนพี่ใช้ด้วย",
+          "start": 33.246,
+          "end": 33.882
+        },
+        {
+          "text": "นะ",
+          "start": 33.894,
+          "end": 34.106
+        }
+      ]
+    }
+  ]
+}

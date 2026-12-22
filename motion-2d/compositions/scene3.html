@@ -1,0 +1,131 @@
+<template>
+  <style>
+    @font-face {
+      font-family: "ThaiSans";
+      src: url("assets/fonts/Sathu.ttf") format("truetype");
+      font-weight: 400 700;
+    }
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      background: radial-gradient(circle at 50% 48%, #451a03 0%, #172554 45%, #070b18 100%);
+      font-family: "ThaiSans", sans-serif;
+    }
+    #s3-banner {
+      position: absolute;
+      top: 155px;
+      left: 50%;
+      margin-left: -400px;
+      width: 800px;
+      padding: 26px 34px;
+      border-radius: 30px;
+      background: rgba(15, 23, 42, 0.92);
+      border: 4px solid #fbbf24;
+      box-shadow: 0 0 50px rgba(251, 191, 36, 0.45);
+      text-align: center;
+      z-index: 8;
+    }
+    #s3-banner-tag {
+      font-size: 36px;
+      font-weight: 700;
+      color: #fde68a;
+    }
+    #s3-banner-name {
+      margin-top: 6px;
+      font-size: 62px;
+      font-weight: 700;
+      color: #ffffff;
+    }
+    #s3-stage {
+      position: absolute;
+      inset: 0;
+      z-index: 3;
+    }
+  </style>
+
+  <div id="root" data-composition-id="scene3" data-width="1080" data-height="1920">
+    <div id="s3-banner">
+      <div id="s3-banner-tag">ไม่ใช่ผี!! ที่แท้คือ...</div>
+      <div id="s3-banner-name">หัวหน้าสุวิทย์พงษ์</div>
+    </div>
+
+    <svg id="s3-stage" viewBox="0 0 1080 1920" width="1080" height="1920">
+      <defs>
+        <linearGradient id="s3-beam" x1="0" y1="1" x2="0.8" y2="0">
+          <stop offset="0%" stop-color="#fde047" stop-opacity="0.58" />
+          <stop offset="100%" stop-color="#fde047" stop-opacity="0.06" />
+        </linearGradient>
+      </defs>
+
+      <!-- Comic starburst rays -->
+      <g id="s3-rays" opacity="0.25">
+        <polygon points="540,940 120,300 320,240" fill="#fbbf24" />
+        <polygon points="540,940 500,200 680,220" fill="#fbbf24" />
+        <polygon points="540,940 880,280 1040,460" fill="#fbbf24" />
+        <polygon points="540,940 960,1220 760,1380" fill="#fbbf24" />
+        <polygon points="540,940 120,1180 260,1360" fill="#fbbf24" />
+      </g>
+
+      <!-- Cartoon Boss Suwitpong (Navy Suit + Red Tie) -->
+      <g id="s3-boss">
+        <!-- Suit shoulders -->
+        <path d="M250,1450 Q250,1110 540,1110 Q830,1110 830,1450 Z" fill="#1e293b" />
+        <!-- White dress shirt V -->
+        <polygon points="465,1115 615,1115 540,1320" fill="#f8fafc" />
+        <!-- Bold red tie -->
+        <polygon points="520,1140 560,1140 578,1390 540,1440 502,1390" fill="#dc2626" />
+        <rect x="515" y="1115" width="50" height="34" rx="8" fill="#b91c1c" />
+        <!-- Neck -->
+        <rect x="492" y="1038" width="96" height="84" fill="#e8b893" />
+        <!-- Face -->
+        <rect x="372" y="690" width="336" height="370" rx="135" fill="#f2c4a0" />
+        <!-- Ears -->
+        <circle cx="366" cy="875" r="36" fill="#e8b893" />
+        <circle cx="714" cy="875" r="36" fill="#e8b893" />
+        <!-- Neat side-part hair -->
+        <path d="M358,840 Q358,640 540,640 Q722,640 722,840 L702,775 Q590,710 430,785 L376,775 Z" fill="#0f172a" />
+        <!-- Stern thick eyebrows -->
+        <line x1="422" y1="815" x2="508" y2="832" stroke="#0f172a" stroke-width="16" stroke-linecap="round" />
+        <line x1="658" y1="815" x2="572" y2="832" stroke="#0f172a" stroke-width="16" stroke-linecap="round" />
+        <!-- Sharp confident eyes -->
+        <ellipse cx="468" cy="872" rx="22" ry="18" fill="#0f172a" />
+        <ellipse cx="612" cy="872" rx="22" ry="18" fill="#0f172a" />
+        <circle cx="474" cy="866" r="6" fill="#ffffff" />
+        <circle cx="618" cy="866" r="6" fill="#ffffff" />
+        <!-- Nose -->
+        <path d="M540,890 L526,942 L552,942" fill="none" stroke="#c0845e" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+        <!-- Eerie confident smirk -->
+        <path d="M476,994 Q555,1030 622,976" fill="none" stroke="#7c2d12" stroke-width="12" stroke-linecap="round" />
+      </g>
+
+      <!-- Ghost sheet sliding off upward at start -->
+      <g id="s3-sheet">
+        <path
+          d="M320,1040 Q320,620 540,620 Q760,620 760,1040 L760,1290 Q700,1220 640,1290 Q590,1350 540,1290 Q490,1220 440,1290 Q380,1350 320,1290 Z"
+          fill="#f1f5f9"
+          opacity="0.96"
+        />
+      </g>
+
+      <!-- Golden flashlight beam -->
+      <polygon id="s3-beam-cone" points="10,1640 240,560 980,760 120,1740" fill="url(#s3-beam)" />
+    </svg>
+  </div>
+
+  <script>
+    const tl = gsap.timeline({ paused: true });
+
+    // Flashlight sweeps in quickly & reveals Boss Suwitpong
+    tl.fromTo("#s3-beam-cone", { opacity: 0, x: -240 }, { opacity: 1, x: 0, duration: 0.45, ease: "power2.out" }, 0.05);
+    tl.fromTo("#s3-sheet", { y: 0, opacity: 0.96 }, { y: -760, opacity: 0, duration: 0.9, ease: "power3.in" }, 0.45);
+    tl.fromTo("#s3-boss", { scale: 0.86, y: 40 }, { scale: 1.0, y: 0, duration: 0.55, ease: "back.out(1.6)" }, 0.55);
+    tl.fromTo("#s3-rays", { opacity: 0, scale: 0.8, transformOrigin: "540px 940px" }, { opacity: 0.34, scale: 1.15, duration: 0.8, ease: "power2.out" }, 1.1);
+    tl.fromTo("#s3-rays", { rotation: 0, transformOrigin: "540px 940px" }, { rotation: 22, duration: 3.1, ease: "none" }, 1.1);
+
+    // Reveal banner punches in right on "หัวหน้าสุวิทย์พงษ์!"
+    tl.fromTo("#s3-banner", { scale: 0.5, opacity: 0, y: -30 }, { scale: 1, opacity: 1, y: 0, duration: 0.45, ease: "back.out(2)" }, 1.55);
+
+    window.__timelines["scene3"] = tl;
+  </script>
+</template>

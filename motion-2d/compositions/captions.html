@@ -1,0 +1,79 @@
+<template>
+  <style>
+    @font-face {
+      font-family: "ThaiSans";
+      src: url("assets/fonts/Sathu.ttf") format("truetype");
+      font-weight: 400 700;
+    }
+    #root {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      font-family: "ThaiSans", sans-serif;
+    }
+    .cap-wrap {
+      position: absolute;
+      left: 96px;
+      right: 96px;
+      bottom: 240px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    .cap-pill {
+      display: inline-block;
+      padding: 20px 38px;
+      border-radius: 26px;
+      background: rgba(2, 6, 23, 0.84);
+      border: 3px solid rgba(255, 255, 255, 0.22);
+      color: #ffffff;
+      font-size: 56px;
+      font-weight: 700;
+      line-height: 1.28;
+      text-align: center;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.55);
+    }
+  </style>
+
+  <div id="root" data-composition-id="captions" data-width="1080" data-height="1920">
+    <div id="cap-01" class="clip cap-wrap" data-start="0.094" data-duration="1.151" data-track-index="0"><span class="cap-pill">ตีสามแล้วเนติวิทย์</span></div>
+    <div id="cap-02" class="clip cap-wrap" data-start="1.289" data-duration="0.669" data-track-index="0"><span class="cap-pill">นั่ง deploy อยู่ใน</span></div>
+    <div id="cap-03" class="clip cap-wrap" data-start="1.991" data-duration="0.691" data-track-index="0"><span class="cap-pill">มุมมืดคนเดียว</span></div>
+    <div id="cap-04" class="clip cap-wrap" data-start="2.736" data-duration="0.735" data-track-index="0"><span class="cap-pill">จู่ๆ ไฟก็ดับ</span></div>
+    <div id="cap-05" class="clip cap-wrap" data-start="3.493" data-duration="0.208" data-track-index="0"><span class="cap-pill">พรึ่บ!</span></div>
+
+    <div id="cap-06" class="clip cap-wrap" data-start="4.558" data-duration="0.68" data-track-index="0"><span class="cap-pill">เงาสีขาวลอย</span></div>
+    <div id="cap-07" class="clip cap-wrap" data-start="5.282" data-duration="0.833" data-track-index="0"><span class="cap-pill">ทะลุกำแพงมาข้าง</span></div>
+    <div id="cap-08" class="clip cap-wrap" data-start="6.126" data-duration="0.987" data-track-index="0"><span class="cap-pill">หลังพร้อมเสียงกระซิบ</span></div>
+    <div id="cap-09" class="clip cap-wrap" data-start="7.146" data-duration="0.866" data-track-index="0"><span class="cap-pill">เย็นยะเยือกว่ายัง</span></div>
+    <div id="cap-10" class="clip cap-wrap" data-start="8.045" data-duration="0.427" data-track-index="0"><span class="cap-pill">อยู่หรอ?</span></div>
+
+    <div id="cap-11" class="clip cap-wrap" data-start="9.334" data-duration="0.833" data-track-index="0"><span class="cap-pill">เนติวิทย์หันขวับไป</span></div>
+    <div id="cap-12" class="clip cap-wrap" data-start="10.189" data-duration="0.965" data-track-index="0"><span class="cap-pill">เจอหน้าชัดๆ อ้าว!</span></div>
+    <div id="cap-13" class="clip cap-wrap" data-start="11.319" data-duration="0.581" data-track-index="0"><span class="cap-pill">ไม่ใช่ผีแต่</span></div>
+    <div id="cap-14" class="clip cap-wrap" data-start="11.933" data-duration="0.943" data-track-index="0"><span class="cap-pill">เป็นหัวหน้าสุวิทย์พงษ์!</span></div>
+
+    <div id="cap-15" class="clip cap-wrap" data-start="13.726" data-duration="1.206" data-track-index="0"><span class="cap-pill">สุวิทย์พงษ์ยิ้มเย็นๆ แล้ว</span></div>
+    <div id="cap-16" class="clip cap-wrap" data-start="14.932" data-duration="0.976" data-track-index="0"><span class="cap-pill">พูดว่าฝากแก้</span></div>
+    <div id="cap-17" class="clip cap-wrap" data-start="15.952" data-duration="0.614" data-track-index="0"><span class="cap-pill">บั๊กให้พี่ก่อน</span></div>
+    <div id="cap-18" class="clip cap-wrap" data-start="16.566" data-duration="0.614" data-track-index="0"><span class="cap-pill">เอาหน้าคั่นลง</span></div>
+    <div id="cap-19" class="clip cap-wrap" data-start="17.202" data-duration="0.636" data-track-index="0"><span class="cap-pill">หกโมงเช้าด้วย</span></div>
+    <div id="cap-20" class="clip cap-wrap" data-start="17.849" data-duration="1.14" data-track-index="0"><span class="cap-pill">นะ น่ากลัวกว่าผี</span></div>
+    <div id="cap-21" class="clip cap-wrap" data-start="19.0" data-duration="0.197" data-track-index="0"><span class="cap-pill">อีก!</span></div>
+  </div>
+
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    document.querySelectorAll(".cap-wrap").forEach((wrap) => {
+      const start = parseFloat(wrap.dataset.start);
+      const pill = wrap.querySelector(".cap-pill");
+      tl.fromTo(
+        pill,
+        { scale: 0.88, y: 12, opacity: 0 },
+        { scale: 1, y: 0, opacity: 1, duration: 0.14, ease: "back.out(2)" },
+        start
+      );
+    });
+    window.__timelines["captions"] = tl;
+  </script>
+</template>

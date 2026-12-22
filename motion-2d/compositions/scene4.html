@@ -1,0 +1,142 @@
+<template>
+  <style>
+    @font-face {
+      font-family: "ThaiSans";
+      src: url("assets/fonts/Sathu.ttf") format("truetype");
+      font-weight: 400 700;
+    }
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      background: radial-gradient(circle at 30% 40%, #4c0519 0%, #0f172a 55%, #050814 100%);
+      font-family: "ThaiSans", sans-serif;
+    }
+    #s4-bug-card {
+      position: absolute;
+      top: 150px;
+      left: 50%;
+      margin-left: -410px;
+      width: 820px;
+      padding: 32px 38px;
+      border-radius: 32px;
+      background: #991b1b;
+      border: 5px solid #fca5a5;
+      box-shadow: 0 0 60px rgba(239, 68, 68, 0.65);
+      text-align: center;
+      z-index: 8;
+    }
+    #s4-bug-badge {
+      display: inline-block;
+      padding: 8px 26px;
+      border-radius: 999px;
+      background: #fef08a;
+      color: #7f1d1d;
+      font-size: 32px;
+      font-weight: 700;
+    }
+    #s4-bug-title {
+      margin-top: 16px;
+      font-size: 62px;
+      font-weight: 700;
+      color: #ffffff;
+      line-height: 1.18;
+    }
+    #s4-bug-time {
+      margin-top: 10px;
+      font-size: 40px;
+      color: #fecaca;
+    }
+    #s4-punch {
+      position: absolute;
+      top: 1185px;
+      left: 50%;
+      margin-left: -400px;
+      width: 800px;
+      padding: 20px 28px;
+      border-radius: 26px;
+      background: #facc15;
+      color: #111827;
+      border: 6px solid #111827;
+      font-size: 64px;
+      font-weight: 700;
+      text-align: center;
+      box-shadow: 0 12px 0 #111827;
+      z-index: 10;
+    }
+    #s4-stage {
+      position: absolute;
+      inset: 0;
+      z-index: 3;
+    }
+  </style>
+
+  <div id="root" data-composition-id="scene4" data-width="1080" data-height="1920">
+    <div id="s4-bug-card">
+      <div id="s4-bug-badge">CRITICAL P0 BUG</div>
+      <div id="s4-bug-title">ฝากแก้ให้พี่หน่อยนะ</div>
+      <div id="s4-bug-time">ก่อนเอาหน้าคั่นลง 06:00 น.!</div>
+    </div>
+
+    <svg id="s4-stage" viewBox="0 0 1080 1920" width="1080" height="1920">
+      <!-- Boss Suwitpong grinning coldly on left -->
+      <g id="s4-boss">
+        <path d="M90,1260 Q90,980 300,980 Q510,980 510,1260 Z" fill="#1e293b" />
+        <polygon points="245,985 355,985 300,1125" fill="#f8fafc" />
+        <polygon points="286,1005 314,1005 326,1180 300,1215 274,1180" fill="#dc2626" />
+        <rect x="180" y="700" width="240" height="270" rx="96" fill="#f2c4a0" />
+        <path d="M170,810 Q170,665 300,665 Q430,665 430,810 L414,762 Q335,716 222,768 Z" fill="#0f172a" />
+        <line x1="215" y1="795" x2="278" y2="808" stroke="#0f172a" stroke-width="12" stroke-linecap="round" />
+        <line x1="385" y1="795" x2="322" y2="808" stroke="#0f172a" stroke-width="12" stroke-linecap="round" />
+        <circle cx="250" cy="836" r="14" fill="#0f172a" />
+        <circle cx="350" cy="836" r="14" fill="#0f172a" />
+        <!-- Big evil grin -->
+        <path d="M242,900 Q300,956 358,895" fill="none" stroke="#7c2d12" stroke-width="11" stroke-linecap="round" />
+      </g>
+
+      <!-- Pale shocked Netivit on right -->
+      <g id="s4-netivit">
+        <path d="M580,1260 Q580,990 785,990 Q990,990 990,1260 Z" fill="#1d4ed8" />
+        <rect x="665" y="710" width="240" height="270" rx="96" fill="#cbd5e1" />
+        <path d="M655,815 Q655,675 785,675 Q915,675 915,815 L898,765 L848,722 L785,752 L722,722 L675,765 Z" fill="#1e293b" />
+        <!-- Blank white soul-left eyes -->
+        <circle cx="732" cy="842" r="24" fill="#ffffff" stroke="#334155" stroke-width="6" />
+        <circle cx="838" cy="842" r="24" fill="#ffffff" stroke="#334155" stroke-width="6" />
+        <ellipse cx="785" cy="924" rx="22" ry="30" fill="#0f172a" />
+      </g>
+
+      <!-- Translucent mini soul floating OUT of Netivit's head! -->
+      <g id="s4-soul">
+        <path
+          d="M720,660 Q720,545 785,545 Q850,545 850,660 L850,745 Q826,718 806,745 Q785,772 764,745 Q742,718 720,745 Z"
+          fill="#e0f2fe"
+          stroke="#7dd3fc"
+          stroke-width="6"
+          opacity="0.88"
+        />
+        <text x="760" y="642" text-anchor="middle" fill="#0f172a" font-size="34" font-weight="700" font-family="ThaiSans">X</text>
+        <text x="810" y="642" text-anchor="middle" fill="#0f172a" font-size="34" font-weight="700" font-family="ThaiSans">X</text>
+        <ellipse cx="785" cy="682" rx="14" ry="18" fill="#0f172a" />
+      </g>
+    </svg>
+
+    <div id="s4-punch">น่ากลัวกว่าผีอีก!!</div>
+  </div>
+
+  <script>
+    const tl = gsap.timeline({ paused: true });
+
+    // Boss grins & P0 BUG card slams down
+    tl.fromTo("#s4-boss", { x: -80, opacity: 0 }, { x: 0, opacity: 1, duration: 0.45, ease: "power3.out" }, 0.05);
+    tl.fromTo("#s4-netivit", { x: 80, opacity: 0 }, { x: 0, opacity: 1, duration: 0.45, ease: "power3.out" }, 0.05);
+    tl.fromTo("#s4-bug-card", { y: -120, scale: 0.65, opacity: 0 }, { y: 0, scale: 1, opacity: 1, duration: 0.48, ease: "back.out(2.1)" }, 1.25);
+
+    // Mini soul floats up out of Netivit's head!
+    tl.fromTo("#s4-soul", { y: 80, opacity: 0, scale: 0.6 }, { y: -120, opacity: 0.92, scale: 1.1, duration: 2.3, ease: "power1.out" }, 2.1);
+
+    // Final punchline banner stamps in on "น่ากลัวกว่าผีอีก!" (~4.2s local)
+    tl.fromTo("#s4-punch", { scale: 1.7, opacity: 0, rotation: -6 }, { scale: 1, opacity: 1, rotation: -2, duration: 0.32, ease: "back.out(2.2)" }, 4.2);
+
+    window.__timelines["scene4"] = tl;
+  </script>
+</template>

@@ -1,0 +1,310 @@
+{
+  "title": "ในบริษัทนี้... 100% ตลอดเวลา",
+  "mc_name": "เนติวิทย์",
+  "boss_name": "สุวิทย์พงษ์",
+  "fps": 30,
+  "voice": "th-TH-NiwatNeural",
+  "rate": "+12%",
+  "scene": {
+    "environment_asset": "office_hallway.glb",
+    "exposure": -0.15,
+    "world_color": [0.04, 0.06, 0.11, 1.0],
+    "world_strength": 0.5,
+    "sign": {
+      "text": "TECH CORP",
+      "location": [0.0, 10.92, 3.65],
+      "size": 0.72,
+      "color": [0.12, 0.90, 1.0, 1.0]
+    },
+    "props": [
+      {
+        "id": "monitor",
+        "asset": "monitor_ai.glb",
+        "location": [-0.18, 9.48, 1.01],
+        "rot_z": 0,
+        "screen_text": {
+          "text": "AI AGENT\n100%",
+          "offset": [0.0, -0.13, 0.78],
+          "size": 0.27,
+          "color": [0.15, 1.0, 0.55, 1.0]
+        }
+      }
+    ],
+    "lights": [
+      {
+        "id": "KeyHall",
+        "type": "AREA",
+        "location": [0.0, -0.5, 4.3],
+        "rot_deg": [20, 0, 0],
+        "energy": 260.0,
+        "size": 3.5,
+        "color": [1.0, 1.0, 1.0]
+      },
+      {
+        "id": "FillFront",
+        "type": "AREA",
+        "location": [2.4, -2.2, 2.8],
+        "rot_deg": [60, 0, 38],
+        "energy": 110.0,
+        "size": 2.5,
+        "color": [0.85, 0.92, 1.0]
+      },
+      {
+        "id": "DeskKey",
+        "type": "AREA",
+        "location": [0.0, 7.2, 4.2],
+        "rot_deg": [26, 0, 0],
+        "energy": 320.0,
+        "size": 3.2,
+        "color": [1.0, 1.0, 1.0]
+      },
+      {
+        "id": "shock_light",
+        "type": "POINT",
+        "location": [-0.65, 6.8, 2.3],
+        "energy": 0.0,
+        "radius": 0.5,
+        "color": [1.0, 0.08, 0.12]
+      }
+    ]
+  },
+  "characters": [
+    {
+      "id": "coworker_1",
+      "asset": "roblox_base.glb",
+      "default_location": [-1.75, 0.25, 0.0],
+      "default_rot_z": 14,
+      "has_tie": false,
+      "colors": {
+        "ShirtMat": [0.16, 0.62, 0.30, 1.0],
+        "PantsMat": [0.14, 0.18, 0.26, 1.0],
+        "SkinMat": [0.90, 0.68, 0.49, 1.0],
+        "HairMat": [0.22, 0.13, 0.07, 1.0]
+      },
+      "badge": {
+        "text": "82%",
+        "color": [0.25, 0.90, 0.42, 1.0]
+      }
+    },
+    {
+      "id": "coworker_2",
+      "asset": "roblox_base.glb",
+      "default_location": [1.75, 0.65, 0.0],
+      "default_rot_z": -16,
+      "has_tie": false,
+      "colors": {
+        "ShirtMat": [0.88, 0.42, 0.12, 1.0],
+        "PantsMat": [0.16, 0.16, 0.22, 1.0],
+        "SkinMat": [0.88, 0.64, 0.45, 1.0],
+        "HairMat": [0.09, 0.07, 0.06, 1.0]
+      },
+      "badge": {
+        "text": "91%",
+        "color": [1.0, 0.62, 0.16, 1.0]
+      }
+    },
+    {
+      "id": "suwitpong",
+      "asset": "roblox_base.glb",
+      "default_location": [-1.25, 3.80, 0.0],
+      "default_rot_z": 8,
+      "has_tie": true,
+      "face_texture": "suwitpong_face.png",
+      "colors": {
+        "ShirtMat": [0.09, 0.15, 0.30, 1.0],
+        "PantsMat": [0.06, 0.09, 0.16, 1.0],
+        "SkinMat": [0.76, 0.60, 0.52, 1.0],
+        "HairMat": [0.11, 0.09, 0.09, 1.0]
+      },
+      "badge": {
+        "text": "95%",
+        "color": [1.0, 0.78, 0.12, 1.0]
+      }
+    },
+    {
+      "id": "netivit",
+      "asset": "roblox_base.glb",
+      "default_location": [0.0, 1.60, 0.0],
+      "default_rot_z": 0,
+      "has_tie": false,
+      "face_texture": "netivit_face.png",
+      "colors": {
+        "ShirtMat": [0.12, 0.48, 0.90, 1.0],
+        "PantsMat": [0.12, 0.14, 0.20, 1.0],
+        "SkinMat": [0.86, 0.65, 0.54, 1.0],
+        "HairMat": [0.07, 0.07, 0.09, 1.0]
+      },
+      "badge": {
+        "text": "100%",
+        "color": [0.12, 0.92, 1.0, 1.0]
+      },
+      "hand_prop": {
+        "asset": "boba_cup.glb",
+        "offset": [-0.08, -0.05, -0.92],
+        "rot_deg": [72, 0, 0],
+        "arm_rot_deg": [-72, 0, -25]
+      }
+    }
+  ],
+  "shots": [
+    {
+      "id": 1,
+      "name": "establishing_hallway",
+      "text": "ในบริษัทนี้ ทุกคนจะมีตัวเลข พลังทำงาน ลอยอยู่บนหัว",
+      "caption_chunks": ["ในบริษัทนี้", "ทุกคนจะมีตัวเลข", "พลังทำงาน", "ลอยอยู่บนหัว"],
+      "camera": {
+        "type": "wide_hallway",
+        "start": [0.0, -5.2, 2.25],
+        "end": [0.0, -3.6, 2.10],
+        "target_start": [0.0, 1.8, 1.75],
+        "target_end": [0.0, 1.8, 1.85],
+        "lens": 23.0
+      },
+      "staging": {
+        "netivit": { "location": [0.0, 1.60, 0.0], "rot_z": 0, "show_prop": false },
+        "suwitpong": { "location": [-1.25, 3.80, 0.0], "rot_z": 8 }
+      },
+      "fx": {}
+    },
+    {
+      "id": 2,
+      "name": "boss_flex",
+      "text": "หัวหน้าสุวิทย์พงษ์มีตั้ง 95 เปอร์เซ็นต์ ใครเห็นก็ต้องหลีกทางให้",
+      "caption_chunks": ["หัวหน้าสุวิทย์พงษ์", "มีตั้ง 95%", "ใครเห็นก็ต้อง", "หลีกทางให้"],
+      "camera": {
+        "type": "medium_low_angle",
+        "start": [-1.1, 1.0, 1.45],
+        "end": [-1.1, 1.6, 1.80],
+        "target_start": [-1.25, 3.8, 1.95],
+        "target_end": [-1.25, 3.8, 2.35],
+        "lens": 36.0
+      },
+      "staging": {
+        "netivit": { "location": [0.0, 1.60, 0.0], "rot_z": 0, "show_prop": false },
+        "suwitpong": { "location": [-1.25, 3.80, 0.0], "rot_z": 8 }
+      },
+      "fx": {}
+    },
+    {
+      "id": 3,
+      "name": "mc_hero",
+      "text": "แต่มีอยู่คนหนึ่ง... เนติวิทย์ ตัวเลขบนหัวพุ่ง 100 เปอร์เซ็นต์ทุกวัน",
+      "caption_chunks": ["แต่มีอยู่คนหนึ่ง...", "เนติวิทย์!", "ตัวเลขพุ่ง 100%", "ทุกวัน!"],
+      "camera": {
+        "type": "hero_low_angle",
+        "start": [0.45, -1.3, 1.35],
+        "end": [0.25, -0.5, 1.60],
+        "target_start": [0.0, 1.6, 1.85],
+        "target_end": [0.0, 1.6, 2.25],
+        "lens": 34.0
+      },
+      "staging": {
+        "netivit": { "location": [0.0, 1.60, 0.0], "rot_z": 0, "show_prop": false },
+        "suwitpong": { "location": [-1.25, 3.80, 0.0], "rot_z": 8 }
+      },
+      "fx": {}
+    },
+    {
+      "id": 4,
+      "name": "coworkers_shock",
+      "text": "ทั้งออฟฟิศยกให้เขาเป็นเทพเจ้าแห่งความขยัน ไม่เคยลุกจากโต๊ะเลยสักนาที",
+      "caption_chunks": ["ทั้งออฟฟิศยกให้", "เป็นเทพเจ้าความขยัน", "ไม่เคยลุกจากโต๊ะ", "เลยสักนาที"],
+      "camera": {
+        "type": "reaction_two_shot",
+        "start": [0.0, -4.4, 2.15],
+        "end": [0.08, -3.7, 2.18],
+        "target_start": [0.0, 0.45, 2.00],
+        "target_end": [0.0, 0.45, 2.08],
+        "lens": 24.0
+      },
+      "staging": {
+        "netivit": { "location": [0.0, 1.60, 0.0], "rot_z": 0, "show_prop": false },
+        "suwitpong": { "location": [-1.25, 3.80, 0.0], "rot_z": 8 }
+      },
+      "fx": {}
+    },
+    {
+      "id": 5,
+      "name": "boss_sneak",
+      "text": "จนวันหนึ่ง หัวหน้าสุวิทย์พงษ์ทนสงสัยไม่ไหว เดินย่องมาแอบดูหน้าจอของเนติวิทย์",
+      "caption_chunks": ["จนวันหนึ่ง...", "หัวหน้าสุวิทย์พงษ์", "เดินย่องมาแอบดู", "หน้าจอของเนติวิทย์"],
+      "camera": {
+        "type": "over_the_shoulder",
+        "start": [-1.55, 5.05, 2.25],
+        "end": [-1.25, 5.95, 2.15],
+        "target_start": [0.25, 8.8, 1.75],
+        "target_end": [0.15, 9.0, 1.75],
+        "lens": 30.0
+      },
+      "staging": {
+        "netivit": { "location": [0.88, 8.20, 0.0], "rot_z": -28, "show_prop": true },
+        "suwitpong": {
+          "location": [-0.95, 6.20, 0.0],
+          "location_end": [-0.75, 7.55, 0.0],
+          "rot_z": 170,
+          "rot_z_end": 160
+        }
+      },
+      "fx": {}
+    },
+    {
+      "id": 6,
+      "name": "monitor_reveal",
+      "text": "ปรากฏว่ามือเขาไม่ได้แตะคีย์บอร์ดเลย... เขาสั่ง AI Agent รันงานให้หมด ส่วนตัวเองนั่งจิบชานมไข่มุก!",
+      "caption_chunks": ["มือไม่ได้แตะคีย์บอร์ดเลย!", "เขาสั่ง AI Agent", "รันงานให้หมด", "ส่วนตัวเองจิบชานมไข่มุก!"],
+      "camera": {
+        "type": "closeup_monitor_pan",
+        "start": [-0.25, 6.55, 1.82],
+        "end": [1.15, 5.25, 1.82],
+        "target_start": [-0.18, 9.35, 1.72],
+        "target_end": [0.88, 8.0, 1.65],
+        "lens": 28.0
+      },
+      "staging": {
+        "netivit": { "location": [0.88, 8.20, 0.0], "rot_z": -22, "show_prop": true },
+        "suwitpong": { "location": [-2.10, 7.40, 0.0], "rot_z": -40 }
+      },
+      "fx": {}
+    },
+    {
+      "id": 7,
+      "name": "boss_shock",
+      "text": "หัวหน้าสุวิทย์พงษ์อึ้งไปสามวิ ก่อนจะกระซิบข้างหูเนติวิทย์ว่า...",
+      "caption_chunks": ["หัวหน้าสุวิทย์พงษ์", "อึ้งไปสามวิ...", "ก่อนกระซิบข้างหู", "เนติวิทย์ว่า..."],
+      "camera": {
+        "type": "dramatic_zoom_in",
+        "start": [-0.75, 5.0, 2.05],
+        "end": [-0.75, 5.9, 2.10],
+        "target_start": [-0.75, 7.65, 2.12],
+        "target_end": [-0.75, 7.65, 2.18],
+        "lens": 42.0
+      },
+      "staging": {
+        "netivit": { "location": [0.88, 8.20, 0.0], "rot_z": -22, "show_prop": true },
+        "suwitpong": { "location": [-0.75, 7.65, 0.0], "rot_z": 0 }
+      },
+      "fx": {
+        "light_energy": { "shock_light": 480.0 }
+      }
+    },
+    {
+      "id": 8,
+      "name": "punchline",
+      "text": "เนติวิทย์... พรุ่งนี้ช่วยสอนพี่ใช้ด้วยนะ!",
+      "caption_chunks": ["เนติวิทย์...", "พรุ่งนี้ช่วยสอนพี่", "ใช้ด้วยนะ!"],
+      "camera": {
+        "type": "punchline_two_shot",
+        "start": [0.10, 4.85, 2.00],
+        "end": [0.10, 4.30, 2.05],
+        "target_start": [0.10, 8.20, 1.92],
+        "target_end": [0.10, 8.20, 1.98],
+        "lens": 30.0
+      },
+      "staging": {
+        "netivit": { "location": [0.85, 8.20, 0.0], "rot_z": -20, "show_prop": true },
+        "suwitpong": { "location": [-0.58, 8.10, 0.0], "rot_z": 24 }
+      },
+      "fx": {}
+    }
+  ]
+}

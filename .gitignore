@@ -1,0 +1,21 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Node / HyperFrames
+node_modules/
+motion-2d/.hyperframes/
+motion-2d/renders/
+
+# Blender backups & rendered intermediates
+*.blend[1-9]
+roblox-story/frames/
+roblox-story/audio/shots/
+roblox-story/audio/clips/
+motion-2d/assets/audio/clips/
+
+# Logs & OS
+*.log
+.DS_Store
